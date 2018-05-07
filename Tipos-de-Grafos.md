@@ -16,7 +16,7 @@ Sabiendo esto podemos catalogar según las características que tenga cada grafo
 * Grafos no Dirigidos : Matriz de Adyacencia Simétrica.
 * Grafo No Conexo: Matriz de Adyacencia con bloques de 0.
 
-|Tipo            |Representación                 |  Característica             |
-|----------------|-------------------------------|-----------------------------|
-|Dirigido	 |`Matriz de Adyacencia`         |'Isn't this fun?'            |
-|Conexo          |`Matriz de Adyacencia`         |"Isn't this fun?"            |
+|Tipo            |Representación                 |
+|----------------|-------------------------------|
+|Dirigido	 |`Matriz de Adyacencia`         |
+|Conexo          |`Matriz de Adyacencia`         |
