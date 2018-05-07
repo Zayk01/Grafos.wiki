@@ -35,4 +35,4 @@ Ejemplo de accesibilidad:
   
 * Matrices de costes:  
 Ejemplo de Matriz de Costes:  
-![Ejemplo de Matriz de Costes](http://img.fenixzone.net/i/bWlKRU9.jpeg)  
+![Ejemplo de Matriz de Costes](http://img.fenixzone.net/i/vkKXDIL.jpeg)  
