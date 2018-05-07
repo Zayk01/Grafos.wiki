@@ -1,0 +1,1 @@
+Hay varias maneras de representar grafos, cada uno con sus ventajas y desventajas. 
