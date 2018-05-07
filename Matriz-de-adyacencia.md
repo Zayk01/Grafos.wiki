@@ -1,0 +1,4 @@
+* Matriz de adyacencia:  
+Ejemplo de Matriz de adyacencia:  
+![Ejemplo de Matriz de adyacencia](http://img.fenixzone.net/i/6GXSYh8.jpeg)  
+
