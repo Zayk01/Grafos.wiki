@@ -2,8 +2,8 @@ La elección de como representar un grafo depende de varios factores como: memor
 Hay varias formas de representar grafos, cada uno con sus ventajas y desventajas.  
   
   
-![Ejemplo de Grafo dirigido](http://img.fenixzone.net/i/MrmNwKp.jpeg)  
-<img src="http://img.fenixzone.net/i/MrmNwKp.jpeg" alt="drawing" style="width: 1px;"/>  
+![Ejemplo de Grafo dirigido](http://img.fenixzone.net/i/MrmNwKp.jpeg=250x250)  
+  
 ***
   
 Formas de representación:  
