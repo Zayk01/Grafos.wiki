@@ -3,7 +3,7 @@ Hay varias formas de representar grafos, cada uno con sus ventajas y desventajas
   
   
 ![Ejemplo de Grafo dirigido](http://img.fenixzone.net/i/MrmNwKp.jpeg)  
-  
+<img src="http://img.fenixzone.net/i/MrmNwKp.jpeg" alt="drawing" style="width: 1px;"/>  
 ***
   
 Formas de representación:  
