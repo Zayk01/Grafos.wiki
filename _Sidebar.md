@@ -1,4 +1,4 @@
-## [**Grafos**](https://github.com/Zayk01/Grafos/wiki/Grafos)
+## [**Grafos**](https://github.com/Zayk01/Grafos/wiki)
 
 * [*Tipos de grafos*](https://github.com/Zayk01/Grafos/wiki/Tipos-de-Grafos)  
   
