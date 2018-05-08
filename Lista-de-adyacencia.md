@@ -1,3 +1,9 @@
+  
+![Ejemplo de Grafo dirigido](http://img.fenixzone.net/i/aO0BrHl.jpeg)  
+  
+
+***
+
 * Lista de adyacencia:  
 Ejemplo:  
 ![Ejemplo de Lista de Adyacencia](http://img.fenixzone.net/i/a0Re5Bg.jpeg)  
