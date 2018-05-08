@@ -1,7 +1,7 @@
 La elección de como representar un grafo depende de varios factores como: memoria ,espacio o tiempo.
 Hay varias formas de representar grafos, cada uno con sus ventajas y desventajas.  
   
-Grafo dirigido y conexo: 
+_Grafo dirigido y conexo_: 
   
 ![Ejemplo de Grafo dirigido](http://img.fenixzone.net/i/aO0BrHl.jpeg)  
   
