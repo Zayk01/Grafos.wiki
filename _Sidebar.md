@@ -13,3 +13,5 @@
   * [*Matriz de adyacencia*](https://github.com/Zayk01/Grafos/wiki/Matriz-de-adyacencia)  
 
   * [*Matriz de costes*](https://github.com/Zayk01/Grafos/wiki/Matriz-de-costes)
+  
+* [*Algoritmos de Grafos*](https://github.com/Zayk01/Grafos/wiki/Algoritmos-de-Grafos)
