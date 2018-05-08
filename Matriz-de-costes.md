@@ -1,5 +1,5 @@
 * Matriz de costes:  
   
-Ejemplo de Matriz de Costes:  
+_Grafo dirigido, conexo y ponderado_:  
   
 ![Ejemplo de Matriz de Costes](http://img.fenixzone.net/i/vkKXDIL.jpeg)  
