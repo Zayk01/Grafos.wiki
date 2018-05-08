@@ -3,3 +3,13 @@
 * [*Tipos de grafos*](https://github.com/Zayk01/Grafos/wiki/Tipos-de-Grafos)  
   
 * [*Representación de grafos*](https://github.com/Zayk01/Grafos/wiki/Representación-de-grafos)
+  
+  * [*Lista de adyacencia*](https://github.com/Zayk01/Grafos/wiki/Lista-de-adyacencia)  
+
+  * [*Lista de aristas*](https://github.com/Zayk01/Grafos/wiki/Lista-de-aristas)  
+
+  * [*Matriz de accesibilidad*](https://github.com/Zayk01/Grafos/wiki/Matriz-de-accesibilidad)  
+
+  * [*Matriz de adyacencia*](https://github.com/Zayk01/Grafos/wiki/Matriz-de-adyacencia)  
+
+  * [*Matriz de costes*](https://github.com/Zayk01/Grafos/wiki/Matriz-de-costes)
