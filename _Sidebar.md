@@ -15,3 +15,5 @@
   * [*Matriz de costes*](https://github.com/Zayk01/Grafos/wiki/Matriz-de-costes)
   
 * [*Algoritmos de Grafos*](https://github.com/Zayk01/Grafos/wiki/Algoritmos-de-Grafos)
+
+  * [*Árboles generadores de coste mínimo*](https://github.com/Zayk01/Grafos/wiki/%C3%81rboles-generadores-de-coste-m%C3%ADnimo)
