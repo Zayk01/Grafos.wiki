@@ -16,7 +16,7 @@
   
 * [*Algoritmos de Grafos*](https://github.com/Zayk01/Grafos/wiki/Algoritmos-de-Grafos)
 
-  * [*Algoritmos de coste mínimo*](https://github.com/Zayk01/Grafos/wiki/Algoritmos-de-caminos-de-coste-m%C3%ADnimo) 
+  * [*Coste mínimo*](https://github.com/Zayk01/Grafos/wiki/Coste-m%C3%ADnimo) 
   
   * [*Árboles generadores de coste mínimo*](https://github.com/Zayk01/Grafos/wiki/%C3%81rboles-generadores-de-coste-m%C3%ADnimo) 
   
