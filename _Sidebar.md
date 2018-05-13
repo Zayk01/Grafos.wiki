@@ -19,5 +19,11 @@
   * [*Algoritmos de coste mínimo*](https://github.com/Zayk01/Grafos/wiki/Algoritmos-de-caminos-de-coste-m%C3%ADnimo) 
   
   * [*Árboles generadores de coste mínimo*](https://github.com/Zayk01/Grafos/wiki/%C3%81rboles-generadores-de-coste-m%C3%ADnimo) 
+  
+* [*Recorrido de Grafos*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos)  
+  
+* [*En Profundidad -DFS-*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos#en-profundidad--dfs-) 
+  
+* [*En Anchura -BFS-*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos#en-anchura--bfs-) 
 
-
+  
