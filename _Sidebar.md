@@ -22,8 +22,8 @@
   
 * [*Recorrido de Grafos*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos)  
   
-* [*En Profundidad -DFS-*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos#en-profundidad--dfs-) 
+  * [*En Profundidad -DFS-*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos#en-profundidad--dfs-) 
   
-* [*En Anchura -BFS-*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos#en-anchura--bfs-) 
+  * [*En Anchura -BFS-*](https://github.com/Zayk01/Grafos/wiki/Recorrido-de-Grafos#en-anchura--bfs-) 
 
   
