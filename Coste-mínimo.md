@@ -1,5 +1,7 @@
 * ## Algoritmo de Dijsktra  
- 
+ El algoritmo de Dijkstra, también llamado algoritmo de caminos mínimos, es un algoritmo para la determinación del camino más corto, dado un vértice origen, hacia el resto de los vértices en un _**grafo ponderado**_. 
+  
+  **Fuente:**[Wikipedia](https://es.wikipedia.org/wiki/Algoritmo_de_Dijkstra)  
   
 * ## Algoritmo de Floyd-Warshall  
   
