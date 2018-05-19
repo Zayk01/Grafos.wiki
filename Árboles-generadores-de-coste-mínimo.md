@@ -1,6 +1,6 @@
-* Algoritmo de Prim  
+* ## Algoritmo de Prim  
   
-* Algoritmo de Kruskal  
+* ## Algoritmo de Kruskal  
   
-* Prim vs Kruskal  
+* ## Prim vs Kruskal  
   
